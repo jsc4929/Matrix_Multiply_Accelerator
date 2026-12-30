@@ -209,7 +209,7 @@ Signed 8-bit의 표현 범위는 다음과 같습니다.
 
 ## 6. Verification
 
-교수님이 제공한 Testbench를 활용하여 행렬 크기별 연산 결과를 검증했습니다.
+제공받은 Testbench를 활용하여 행렬 크기별 연산 결과를 검증했습니다.
 
 **Verification Scope**
 
@@ -276,7 +276,7 @@ Matrix_Multiplier_Accelerator/
 | `pipeMAC.v` | 곱셈 및 누산 연산을 수행하는 MAC 모듈 |
 | `ov_check.v` | 최종 출력 데이터의 Overflow 검사 |
 | `delay1.v`~`delay5.v` | 입력 및 출력 타이밍 정렬 |
-| `testbench.v` | 교수님 제공 Testbench |
+| `testbench.v` | 제공 받은 Testbench |
 | `weight.hex` | Weight 행렬의 시뮬레이션 입력 데이터 |
 | `in_transpose.hex` | 전치된 Input 행렬의 시뮬레이션 입력 데이터 |
 | `prj1.f` | 시뮬레이션 파일 목록 |
