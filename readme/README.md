@@ -280,3 +280,10 @@ Matrix_Multiplier_Accelerator/
 | `weight.hex` | Weight 행렬의 시뮬레이션 입력 데이터 |
 | `in_transpose.hex` | 전치된 Input 행렬의 시뮬레이션 입력 데이터 |
 | `prj1.f` | 시뮬레이션 파일 목록 |
+
+## 9. Notes
+
+과제 명세에 따라 다음 조건으로 설계했습니다.
+
+- **Overflow 검출**: MAC 내부 연산 중의 overflow는 고려하지 않고, 마지막 연산 결과에만 적용
+- **1회 연산**: 연속 연산을 위한 재시작 기능 없이, 행렬 곱셈을 1회만 수행
