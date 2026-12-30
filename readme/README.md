@@ -12,8 +12,8 @@
 - **Simulation:** Icarus Verilog
 - **Waveform Analysis:** GTKWave
 - **Architecture:** 5×5 Systolic Array
-- **Project Type:** 2인 팀 프로젝트
-
+- **Project Type:** 2인 학부 팀 프로젝트
+- **Participated in:** 역할을 나누지 않고 공동 작업
 ## 2. Design Specification
 
 | 항목 | 내용 |
