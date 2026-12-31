@@ -12,8 +12,9 @@
 - **Simulation:** Icarus Verilog
 - **Waveform Analysis:** GTKWave
 - **Architecture:** 5×5 Systolic Array
-- **Project Type:** 2인 팀 프로젝트
-
+- **Project Type:** 2인 팀 학부 프로젝트
+- **Role:** 공동작업
+  
 ## 2. Design Specification
 
 | 항목 | 내용 |
@@ -209,7 +210,7 @@ Signed 8-bit의 표현 범위는 다음과 같습니다.
 
 ## 6. Verification
 
-교수님이 제공한 Testbench를 활용하여 행렬 크기별 연산 결과를 검증했습니다.
+제공받은 Testbench를 활용하여 행렬 크기별 연산 결과를 검증했습니다.
 
 **Verification Scope**
 
@@ -217,7 +218,6 @@ Signed 8-bit의 표현 범위는 다음과 같습니다.
 |---|---|
 | N | 1~5 |
 | T | 1~10 |
-| Total Combinations | 50 |
 
 지원하는 모든 N, T 조합에서 시뮬레이션을 수행하고 각 조건에 대한 출력 결과를 확인했습니다.
 
@@ -276,7 +276,14 @@ Matrix_Multiplier_Accelerator/
 | `pipeMAC.v` | 곱셈 및 누산 연산을 수행하는 MAC 모듈 |
 | `ov_check.v` | 최종 출력 데이터의 Overflow 검사 |
 | `delay1.v`~`delay5.v` | 입력 및 출력 타이밍 정렬 |
-| `testbench.v` | 교수님 제공 Testbench |
+| `testbench.v` | 제공된 Testbench |
 | `weight.hex` | Weight 행렬의 시뮬레이션 입력 데이터 |
 | `in_transpose.hex` | 전치된 Input 행렬의 시뮬레이션 입력 데이터 |
 | `prj1.f` | 시뮬레이션 파일 목록 |
+
+## 8. Notes
+
+과제 명세에 따라 다음 조건으로 설계했습니다.
+
+- **Overflow 검출**: MAC 내부 연산 중의 overflow는 고려하지 않고, 마지막 연산 결과에만 적용
+- **1회 연산**: 연속 연산을 위한 재시작 기능 없이, 행렬 곱셈을 1회만 수행
