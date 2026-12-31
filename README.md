@@ -14,6 +14,7 @@
 - **Architecture:** 5×5 Systolic Array
 - **Project Type:** 2인 팀 학부 프로젝트
 - **Role:** 공동작업
+- **Duration:** 2 weeks
   
 ## 2. Design Specification
 
